@@ -471,3 +471,28 @@ section { padding: 56px 0; }
 @media (max-width: 760px) {
   .wa-float { right: 12px; bottom: 12px; padding: 10px 16px; }
 }
+
+/* Mobile fixes (2026-11-03) */
+html, body { overflow-x: hidden; }
+@media (max-width: 860px) {
+  .hero-art { order: 0; display: none; }          /* text + CTAs first; the icon is already in the header */
+  .hero { padding-top: 36px; }
+  .hero-ctas { gap: 12px; }
+  .hero-ctas .btn-whatsapp { width: 100%; justify-content: center; text-align: center; }
+}
+@media (max-width: 560px) {
+  .nav { gap: 10px; }
+  .brand { font-size: 17px; gap: 8px; min-width: 0; }
+  .brand img { width: 30px; height: 30px; }
+  .nav-cta { gap: 8px; flex-shrink: 0; }
+  .nav-cta .btn-primary { padding: 9px 14px; font-size: 14px; white-space: nowrap; }
+  .nav-cta .btn-primary .long { display: none; }
+  .section-head h2 { font-size: 26px; }
+  .setup-card h2 { font-size: 24px; }
+  .final-ctas { flex-direction: column; }
+  .final-ctas .btn-lg { width: 100%; justify-content: center; }
+  .wa-float { right: 12px; bottom: 12px; padding: 10px 14px; font-size: 14px; }
+  .site-footer { padding-bottom: 72px; }          /* room so the float button never covers footer text */
+}
+.short-only { display: none; }
+@media (max-width: 560px) { .short-only { display: inline; } }
