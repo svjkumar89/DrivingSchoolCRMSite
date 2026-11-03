@@ -459,8 +459,15 @@ section { padding: 56px 0; }
 .setup-card li { margin: 6px 0; }
 .setup-cta { text-align: center; }
 .setup-note { margin-top: 12px; font-size: 14px; color: #475569; }
-.wa-float { position: fixed; left: 16px; bottom: 16px; z-index: 50; background: #25D366; color: #fff; padding: 12px 18px; border-radius: 999px; font-weight: 600; box-shadow: 0 6px 20px rgba(0,0,0,0.18); }
+.wa-float { position: fixed; right: 20px; bottom: 20px; z-index: 50; background: #25D366; color: #fff; padding: 12px 18px; border-radius: 999px; font-weight: 600; box-shadow: 0 6px 20px rgba(0,0,0,0.18); }
 .wa-float:hover { color: #fff; text-decoration: none; background: #1EBE5A; }
 @media (max-width: 760px) {
   .setup-card { grid-template-columns: 1fr; padding: 24px; }
+}
+.final-ctas { display: flex; justify-content: center; align-items: center; gap: 16px; flex-wrap: wrap; }
+.final-ctas .play-badge { display: inline-flex; margin: -12px 0; }
+.final-ctas .play-badge img { display: block; }
+.final-ctas .btn-lg { height: 56px; display: inline-flex; align-items: center; }
+@media (max-width: 760px) {
+  .wa-float { right: 12px; bottom: 12px; padding: 10px 16px; }
 }
