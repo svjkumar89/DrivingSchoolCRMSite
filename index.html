@@ -171,9 +171,9 @@
           <a href="https://play.google.com/store/apps/details?id=com.driveoffice.app" rel="noopener" aria-label="Get DrivingSchoolCRM on Google Play">
             <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" height="64" style="height: 64px; width: auto; margin: -10px 0;">
           </a>
-          <a class="btn btn-outline" href="#pricing">See pricing</a>
+          <a class="btn btn-whatsapp js-demo" data-cta="hero" href="https://wa.me/918300930050?text=Hi%2C%20I%20run%20a%20driving%20school.%20I%27d%20like%20a%20free%20demo%20of%20DrivingSchoolCRM." rel="noopener" target="_blank">💬 Free demo on WhatsApp</a>
         </div>
-        <p class="hero-note">Free to start · Works offline · Cancel anytime</p>
+        <p class="hero-note">Free to start · Free setup · Works offline · Cancel anytime</p>
       </div>
       <div class="hero-art">
         <img src="/assets/icon-512.png" alt="DrivingSchoolCRM app icon" width="260" height="260">
@@ -289,6 +289,27 @@
               <p>Already tracking customers in a spreadsheet? Import them directly via CSV instead of typing everything again.</p>
             </div>
           </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="setup">
+    <div class="container">
+      <div class="setup-card">
+        <div>
+          <span class="eyebrow">Free setup for new schools</span>
+          <h2>We set it up for you — free</h2>
+          <p>No time for data entry? Send us your student list (Excel, or even a photo of your register) on WhatsApp. We'll enter your first 20 students and their LLR / licence dates, then show you the app on a 15-minute call.</p>
+          <ul>
+            <li>✓ Free 15-minute demo on WhatsApp or phone, in Tamil or English</li>
+            <li>✓ First 20 students entered for you</li>
+            <li>✓ Help moving your old Excel data in</li>
+          </ul>
+        </div>
+        <div class="setup-cta">
+          <a class="btn btn-whatsapp btn-lg js-demo" data-cta="setup" href="https://wa.me/918300930050?text=Hi%2C%20I%27d%20like%20the%20free%20setup%20for%20my%20driving%20school." rel="noopener" target="_blank">💬 Get free setup</a>
+          <p class="setup-note">Or call / WhatsApp <a class="js-demo" data-cta="setup-tel" href="tel:+918300930050">+91 83009 30050</a></p>
         </div>
       </div>
     </div>
@@ -452,9 +473,12 @@
       <a href="https://play.google.com/store/apps/details?id=com.driveoffice.app" rel="noopener" aria-label="Get DrivingSchoolCRM on Google Play">
         <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" height="72" style="height: 72px; width: auto;">
       </a>
+      <p style="margin-top: 14px;"><a class="btn btn-whatsapp js-demo" data-cta="footer-cta" href="https://wa.me/918300930050?text=Hi%2C%20I%20run%20a%20driving%20school.%20I%27d%20like%20a%20free%20demo%20of%20DrivingSchoolCRM." rel="noopener" target="_blank">💬 Talk to us on WhatsApp</a></p>
     </div>
   </section>
 </main>
+
+<a class="wa-float js-demo" data-cta="float" href="https://wa.me/918300930050?text=Hi%2C%20I%20run%20a%20driving%20school.%20I%27d%20like%20a%20free%20demo%20of%20DrivingSchoolCRM." rel="noopener" target="_blank" aria-label="Chat with us on WhatsApp">💬 Free demo</a>
 
 <footer class="site-footer">
   <div class="container">
@@ -496,6 +520,20 @@
 
 <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
 <script src="/js/main.js"></script>
+<script>
+  // Conversion tracking for ads: each demo/WhatsApp/Play click fires a GA4 event
+  // (mark "generate_lead" as a key event in GA4, then import it into Google Ads).
+  document.querySelectorAll('.js-demo').forEach(function (el) {
+    el.addEventListener('click', function () {
+      if (window.gtag) gtag('event', 'generate_lead', { cta: el.getAttribute('data-cta') || 'unknown' });
+    });
+  });
+  document.querySelectorAll('a[href*="play.google.com/store/apps/details"]').forEach(function (el) {
+    el.addEventListener('click', function () {
+      if (window.gtag) gtag('event', 'play_store_click');
+    });
+  });
+</script>
   <script src="https://cortex.concurwebclient.in/sm-chat.js" data-chat-id="97be16e6-fdc4-4f0b-8f2a-faa20a5e9785" data-chat-key="5bf7a48a8d158c3e258dcce51d4df5f860738b0437a9e494" data-title="Web Chat"></script>
   <!--Start of Tawk.to Script 
 <script type="text/javascript">
