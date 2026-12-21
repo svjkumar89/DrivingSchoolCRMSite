@@ -1,45 +1,81 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://drivingschoolcrm.site/</loc>
-    <lastmod>2026-07-13</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <image:image><image:loc>https://drivingschoolcrm.site/assets/screen-dashboard-640.jpg</image:loc><image:title>DrivingSchoolCRM dashboard screen</image:title></image:image>
+    <image:image><image:loc>https://drivingschoolcrm.site/assets/screen-renewals-640.jpg</image:loc><image:title>DrivingSchoolCRM renewals screen</image:title></image:image>
+    <image:image><image:loc>https://drivingschoolcrm.site/assets/screen-vehicles-640.jpg</image:loc><image:title>DrivingSchoolCRM vehicles screen</image:title></image:image>
+    <image:image><image:loc>https://drivingschoolcrm.site/assets/screen-customers-640.jpg</image:loc><image:title>DrivingSchoolCRM customers screen</image:title></image:image>
   </url>
   <url>
-    <loc>https://drivingschoolcrm.site/privacy-policy.html</loc>
+    <loc>https://drivingschoolcrm.site/driving-school-software/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://drivingschoolcrm.site/rto-agent-software/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://drivingschoolcrm.site/vehicle-renewal-reminders/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://drivingschoolcrm.site/licence-llr-expiry-tracker/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://drivingschoolcrm.site/web-app/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://drivingschoolcrm.site/assets/web-dashboard-1280.jpg</image:loc><image:title>DrivingSchoolCRM web app dashboard (sample data)</image:title></image:image>
+    <image:image><image:loc>https://drivingschoolcrm.site/assets/web-renewals-1280.jpg</image:loc><image:title>DrivingSchoolCRM web app renewals table (sample data)</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://drivingschoolcrm.site/privacy-policy</loc>
     <lastmod>2026-07-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://drivingschoolcrm.site/terms.html</loc>
+    <loc>https://drivingschoolcrm.site/terms</loc>
     <lastmod>2026-07-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://drivingschoolcrm.site/delete-account.html</loc>
+    <loc>https://drivingschoolcrm.site/delete-account</loc>
     <lastmod>2026-07-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.4</priority>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://drivingschoolcrm.site/tms-office/privacy-policy.html</loc>
+    <loc>https://drivingschoolcrm.site/tms-office/privacy-policy</loc>
     <lastmod>2026-07-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://drivingschoolcrm.site/tms-office/terms.html</loc>
+    <loc>https://drivingschoolcrm.site/tms-office/terms</loc>
     <lastmod>2026-07-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://drivingschoolcrm.site/tms-office/delete-account.html</loc>
+    <loc>https://drivingschoolcrm.site/tms-office/delete-account</loc>
     <lastmod>2026-07-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.4</priority>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
   </url>
 </urlset>
