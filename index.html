@@ -143,6 +143,22 @@
     },
     {
      "@type": "Offer",
+     "name": "Web Access add-on (yearly)",
+     "price": "1999",
+     "priceCurrency": "INR",
+     "priceSpecification": {
+      "@type": "UnitPriceSpecification",
+      "price": "1999",
+      "priceCurrency": "INR",
+      "billingDuration": "P1Y",
+      "unitText": "YEAR"
+     },
+     "description": "Use the DriveOffice web app at app.drivingschoolcrm.site on a computer. Requires Pro or Business (cloud sync); bought in the Android app through Google Play.",
+     "url": "https://drivingschoolcrm.site/web-app/",
+     "availability": "https://schema.org/InStock"
+    },
+    {
+     "@type": "Offer",
      "name": "WhatsApp Reminders add-on (yearly)",
      "price": "1500",
      "priceCurrency": "INR",
@@ -224,7 +240,7 @@
      "name": "Can I use it on a computer?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Not yet. A web app for your office computer, with the dashboard, renewals, customers, vehicles, leads, payments and reports, is coming soon as the Web Access add-on. Its price will be announced when it launches. See how it looks."
+      "text": "Yes. The web app is live at app.drivingschoolcrm.site: sign in with Google using the same account as the phone app. It needs a Pro or Business plan plus the Web Access add-on (₹1,999 per year, bought in the Android app through Google Play). See how it looks."
      }
     }
    ]
@@ -576,18 +592,20 @@
         <p class="small muted gap-top">Requires an active Pro or Business subscription. Billed through Google Play.</p>
       </div>
       <div class="addon">
-        <h3>Web Access <span class="tag tag--soon">Coming soon</span></h3>
-        <p class="price"><small>Price announced at launch</small></p>
-        <p>Use DrivingSchoolCRM on your office computer: a bigger screen for the dashboard, renewals, customers, vehicles, leads, payments and reports, with the same records as your phone.</p>
+        <h3>Web Access</h3>
+        <p class="price">₹1,999 <small>/ year</small></p>
+        <p>Use DrivingSchoolCRM on your office computer at app.drivingschoolcrm.site: a bigger screen for the dashboard, renewals, customers, vehicles, leads, payments and reports, with the same records as your phone.</p>
         <ul>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span>Full-width renewals table with search and filters</span></li>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span>Reports for this month, last 3 months, this year or all time</span></li>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span>CSV export of customers, renewals, payments and leads</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span>Needs Pro or Business (cloud sync); sign in with the same Google account</span></li>
         </ul>
         <div class="cta-row">
-          <a class="btn btn--line" href="/web-app/">See how it looks</a>
-          <a class="btn btn--wa js-demo" data-cta="web-notify" href="https://wa.me/918300930050?text=Hi%2C%20please%20tell%20me%20when%20Web%20Access%20(DrivingSchoolCRM%20on%20a%20computer)%20is%20available." rel="noopener" target="_blank"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.5L3 21l2-5.5A8.4 8.4 0 1 1 21 11.5z"/></svg>Get notified</a>
+          <a class="btn btn--go" data-cta="web-login-addon" href="https://app.drivingschoolcrm.site/" rel="noopener">Log in to the web app</a>
+          <a class="btn btn--line" href="/web-app/">About Web Access</a>
         </div>
+        <p class="small muted gap-top">An add-on on top of Pro or Business. Buy it in the Android app: More → Web Access. Billed yearly through Google Play.</p>
       </div>
     </div>
   </div>
@@ -596,15 +614,16 @@
 <section class="band band--ink" id="web" aria-labelledby="web-h">
   <div class="wrap web" data-reveal>
     <div>
-      <h2 id="web-h">On your computer too, coming soon</h2>
-      <p class="lede">The web app shows the records your phones already sync, laid out for a big screen: what needs a call today, and the money that came in.</p>
-      <div class="cta-row"><a class="btn btn--go" href="/web-app/">See the web app</a><a class="btn btn--line js-demo" data-cta="web-notify-2" href="https://wa.me/918300930050?text=Hi%2C%20please%20tell%20me%20when%20Web%20Access%20(DrivingSchoolCRM%20on%20a%20computer)%20is%20available." rel="noopener" target="_blank">Get notified</a></div>
+      <h2 id="web-h">On your computer too: the web app is live</h2>
+      <p class="lede">Sign in with Google at app.drivingschoolcrm.site, using the same account as the phone app. You get the dashboard, customers, vehicles, renewals, leads, payments and reports, with searchable lists, CSV export and light or dark mode.</p>
+      <p class="small">Web Access is an add-on for Pro and Business plans: ₹1,999 per year, bought in the Android app.</p>
+      <div class="cta-row"><a class="btn btn--go" data-cta="web-login" href="https://app.drivingschoolcrm.site/" rel="noopener">Log in to the web app</a><a class="btn btn--line js-play" data-cta="web-android" href="https://play.google.com/store/apps/details?id=com.driveoffice.app" rel="noopener">Get the Android app</a></div>
     </div>
     <figure class="reveal flush">
       <div class="browser"><div class="browser__bar" aria-hidden="true"><i></i><i></i><i></i><span>Dashboard</span></div>
         <picture><source type="image/webp" srcset="/assets/web-dashboard-720.webp 720w, /assets/web-dashboard-1280.webp 1280w" sizes="(max-width: 860px) 100vw, 680px"><img src="/assets/web-dashboard-1280.jpg" alt="Web app dashboard with expiring and expired counts, revenue this month, open leads, a needs-attention renewals table and recent payments" width="1280" height="710" loading="lazy" decoding="async"></picture>
       </div>
-      <figcaption class="sample-note">Sample data for a fictional school. Web Access is not on sale yet.</figcaption>
+      <figcaption class="sample-note">Sample data for a fictional school.</figcaption>
     </figure>
   </div>
 </section>
@@ -647,7 +666,7 @@
   </details>
   <details>
     <summary>Can I use it on a computer?</summary>
-    <div class="answer"><p>Not yet. A web app for your office computer, with the dashboard, renewals, customers, vehicles, leads, payments and reports, is coming soon as the Web Access add-on. Its price will be announced when it launches. <a href="/web-app/">See how it looks</a>.</p></div>
+    <div class="answer"><p>Yes. The web app is live at app.drivingschoolcrm.site: sign in with Google using the same account as the phone app. It needs a Pro or Business plan plus the Web Access add-on (₹1,999 per year, bought in the Android app through Google Play). <a href="/web-app/">See how it looks</a>.</p></div>
   </details>
 </div>
   </div>
@@ -689,7 +708,7 @@
           <li><a href="/rto-agent-software/">RTO agent software</a></li>
           <li><a href="/vehicle-renewal-reminders/">Vehicle renewal reminders</a></li>
           <li><a href="/licence-llr-expiry-tracker/">Licence & LLR expiry tracker</a></li>
-          <li><a href="/web-app/">Web app (coming soon)</a></li>
+          <li><a href="/web-app/">Web app</a></li>
           <li><a href="https://app.drivingschoolcrm.site/" rel="noopener">Web app log in</a></li>
         </ul>
       </nav>
