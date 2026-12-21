@@ -508,7 +508,8 @@ html:not(.has-js) .js-only { display: none; }
 }
 
 /* Header "Log in" button (outline, same height as btn--sm) */
-.nav .btn--login { gap: var(--s2); padding: 0 var(--s4); }
+.nav a.btn { padding: 0 var(--s4); }  /* .nav a { padding: 8px 0 } must not strip button padding */
+.nav .btn--login { gap: var(--s2); }
 .btn--login svg { width: 18px; height: 18px; flex: none; }
 .nav .btn--login, .nav .btn--login:hover { color: var(--ink); }
 .btn--login:hover { border-color: var(--go); }
