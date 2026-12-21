@@ -112,7 +112,7 @@
     var b7 = tl.querySelector('[data-bubble="7"]');
     var b1 = tl.querySelector('[data-bubble="1"]');
     var ins = rows.filter(function (r) { return r.key === 'ins'; })[0];
-    var msg = function (exp) { return 'Hi Uma, this is a reminder that your vehicle TN 37 NZ 9488\u2019s Insurance is expiring on ' + fmt(exp) + '. Please contact us to renew it at the earliest.'; };
+    var msg = function (exp) { return 'Hi Uma, this is a reminder that your vehicle TN 00 AB ****\u2019s Insurance is expiring on ' + fmt(exp) + '. Please contact us to renew it at the earliest.'; };
     [b7, b1].forEach(function (b) { b.firstChild.textContent = msg(ins.exp); });
 
     function render(day, done) {

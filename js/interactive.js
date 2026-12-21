@@ -37,10 +37,10 @@
     var def = D.addDays(today, 12);
     date.value = def.getFullYear() + '-' + String(def.getMonth() + 1).padStart(2, '0') + '-' + String(def.getDate()).padStart(2, '0');
 
-    function cleanReg(v) { return v.toUpperCase().replace(/[^A-Z0-9 ]/g, '').replace(/\s+/g, ' ').trim(); }
+    function cleanReg(v) { return v.toUpperCase().replace(/[^A-Z0-9 *]/g, '').replace(/\s+/g, ' ').trim(); }
 
     function update() {
-      var plate = cleanReg(reg.value) || 'TN 37 NZ 9488';
+      var plate = cleanReg(reg.value) || 'TN 00 AB ****';
       var opt = docSel.options[docSel.selectedIndex];
       var type = opt.value;
       var personal = opt.getAttribute('data-personal') === '1';
