@@ -167,6 +167,7 @@
       paused = !paused;
       btn.setAttribute('aria-pressed', paused ? 'true' : 'false');
       btn.querySelector('span').textContent = paused ? 'Play' : 'Pause';
+      btn.querySelector('svg').innerHTML = paused ? '<path d="M6 3.5v17l14-8.5z"/>' : '<path d="M8 5v14M16 5v14"/>';
       if (paused) stop(); else schedule(STEP);
     });
   }
