@@ -1,553 +1,716 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-IN">
 <head>
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-6E0V2QKHQQ"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-6E0V2QKHQQ');
-</script>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>DrivingSchoolCRM — Driving School Management App | Leads, Renewals &amp; Payments</title>
-<meta name="description" content="The all-in-one CRM app for Indian driving schools &amp; RTO agents. Track customers, vehicles, RC/FC/Insurance/PUC renewals, licence &amp; LLR expiry, leads and payments. Automatic WhatsApp renewal reminders available as add-on. Free to start, works offline. Available on Google Play.">
-<meta name="keywords" content="driving school software, driving school CRM, driving school management app, RC FC insurance PUC renewal reminder, learner licence tracking software, RTO agent app, motor training school software India">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Driving School Software &amp; RTO Renewal App | DrivingSchoolCRM</title>
+<meta name="description" content="Android app for Indian driving schools and RTO agents: customers, LLR and licence dates, RC, FC, insurance, PUC and permit renewals, leads and fees.">
 <link rel="canonical" href="https://drivingschoolcrm.site/">
-<meta name="robots" content="index, follow">
+<meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="theme-color" content="#0F172A">
-
-<!-- Open Graph -->
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="DrivingSchoolCRM">
-<meta property="og:title" content="DrivingSchoolCRM — Manage Leads, Customers, Vehicles &amp; Renewals">
-<meta property="og:description" content="All-in-one CRM for driving schools. Leads, customers, vehicles, renewals, licence &amp; LLR tracking, payments and reports — with WhatsApp renewal reminders add-on. Offline-first, built for Indian driving schools.">
-<meta property="og:image" content="https://drivingschoolcrm.site/assets/og-image.png">
-<meta property="og:url" content="https://drivingschoolcrm.site/">
-
-<!-- Twitter -->
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="DrivingSchoolCRM — Driving School Management Software">
-<meta name="twitter:description" content="Leads, customers, vehicles, renewals, licence &amp; LLR tracking, payments and reports — all in one offline-first app.">
-<meta name="twitter:image" content="https://drivingschoolcrm.site/assets/og-image.png">
-
+<link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/poppins-700-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/css/site.css?v=20261221">
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
-<link rel="stylesheet" href="/css/style.css?v=20261103b">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
-
+<link rel="manifest" href="/manifest.webmanifest">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DrivingSchoolCRM">
+<meta property="og:locale" content="en_IN">
+<meta property="og:title" content="Driving School Software &amp; RTO Renewal App | DrivingSchoolCRM">
+<meta property="og:description" content="Android app for Indian driving schools and RTO agents: customers, LLR and licence dates, RC, FC, insurance, PUC and permit renewals, leads and fees.">
+<meta property="og:url" content="https://drivingschoolcrm.site/">
+<meta property="og:image" content="https://drivingschoolcrm.site/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="DrivingSchoolCRM app screens: renewals list and dashboard">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Driving School Software &amp; RTO Renewal App | DrivingSchoolCRM">
+<meta name="twitter:description" content="Android app for Indian driving schools and RTO agents: customers, LLR and licence dates, RC, FC, insurance, PUC and permit renewals, leads and fees.">
+<meta name="twitter:image" content="https://drivingschoolcrm.site/assets/og-image.png">
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "name": "DrivingSchoolCRM",
-  "operatingSystem": "ANDROID",
-  "applicationCategory": "BusinessApplication",
-  "url": "https://drivingschoolcrm.site/",
-  "installUrl": "https://play.google.com/store/apps/details?id=com.driveoffice.app",
-  "image": "https://drivingschoolcrm.site/assets/icon-512.png",
-  "description": "All-in-one CRM for driving schools — leads, customers, vehicles, RC/FC/Insurance/PUC renewals, driving licence & LLR expiry tracking, payments and reports. Works offline and syncs across devices.",
-  "offers": [
-    {
-      "@type": "Offer",
-      "name": "Free",
-      "price": "0",
-      "priceCurrency": "INR",
-      "description": "Free forever — 25 customers, 25 vehicles, 1 branch, fully offline."
-    },
-    {
-      "@type": "Offer",
-      "name": "Pro (monthly)",
-      "price": "499",
-      "priceCurrency": "INR",
-      "description": "Cloud sync, push renewal reminders, cloud backup, 5 branches, 500 customers, 2000 vehicles. WhatsApp reminders available as add-on."
-    },
-    {
-      "@type": "Offer",
-      "name": "Business (monthly)",
-      "price": "699",
-      "priceCurrency": "INR",
-      "description": "Everything in Pro plus team member logins, 10 branches, unlimited customers and vehicles. WhatsApp reminders available as add-on."
-    },
-    {
-      "@type": "Offer",
-      "name": "WhatsApp Reminders (monthly)",
-      "price": "150",
-      "priceCurrency": "INR",
-      "description": "Automatic WhatsApp reminders to customers 7 days and 1 day before renewal expiry. Groups multiple renewals into one message per customer. 500 messages per branch per month, India-only. Requires Pro or Business plan."
-    },
-    {
-      "@type": "Offer",
-      "name": "WhatsApp Reminders (annual)",
-      "price": "1500",
-      "priceCurrency": "INR",
-      "description": "Automatic WhatsApp reminders to customers 7 days and 1 day before renewal expiry. Groups multiple renewals into one message per customer. 500 messages per branch per month, India-only. Requires Pro or Business plan."
-    }
-  ],
-  "author": {
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://drivingschoolcrm.site/#org",
+   "name": "DrivingSchoolCRM",
+   "url": "https://drivingschoolcrm.site/",
+   "logo": "https://drivingschoolcrm.site/assets/icon-512.png",
+   "email": "axebelk.apps@gmail.com",
+   "founder": {
     "@type": "Person",
     "name": "Vijay Kumar"
-  }
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
+   },
+   "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "customer support",
+    "email": "axebelk.apps@gmail.com",
+    "telephone": "+918300930050",
+    "areaServed": "IN",
+    "availableLanguage": [
+     "English",
+     "Tamil"
+    ]
+   }
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://drivingschoolcrm.site/#website",
+   "name": "DrivingSchoolCRM",
+   "url": "https://drivingschoolcrm.site/",
+   "inLanguage": "en-IN",
+   "publisher": {
+    "@id": "https://drivingschoolcrm.site/#org"
+   }
+  },
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://drivingschoolcrm.site/#app",
+   "name": "DrivingSchoolCRM",
+   "operatingSystem": "Android",
+   "applicationCategory": "BusinessApplication",
+   "url": "https://drivingschoolcrm.site/",
+   "installUrl": "https://play.google.com/store/apps/details?id=com.driveoffice.app",
+   "downloadUrl": "https://play.google.com/store/apps/details?id=com.driveoffice.app",
+   "image": "https://drivingschoolcrm.site/assets/icon-512.png",
+   "inLanguage": "en",
+   "screenshot": [
+    "https://drivingschoolcrm.site/assets/screen-dashboard-640.jpg",
+    "https://drivingschoolcrm.site/assets/screen-renewals-640.jpg",
+    "https://drivingschoolcrm.site/assets/screen-vehicles-640.jpg",
+    "https://drivingschoolcrm.site/assets/screen-customers-640.jpg"
+   ],
+   "description": "Offline-first app for Indian driving schools and RTO service agents: customers, vehicles, RC/FC/Insurance/PUC/Permit renewals, driving licence and LLR expiry tracking, leads, payments and reports.",
+   "publisher": {
+    "@id": "https://drivingschoolcrm.site/#org"
+   },
+   "offers": [
     {
-      "@type": "Question",
-      "name": "Does DrivingSchoolCRM work without internet?",
-      "acceptedAnswer": {"@type": "Answer", "text": "Yes. Every screen works fully offline from data stored on your device. Cloud sync on Pro and Business keeps your data backed up and available on multiple devices whenever you are online."}
+     "@type": "Offer",
+     "name": "Free",
+     "price": "0",
+     "priceCurrency": "INR",
+     "description": "25 customers, 25 vehicles, 1 branch, fully offline on one device.",
+     "url": "https://drivingschoolcrm.site/#pricing",
+     "availability": "https://schema.org/InStock"
     },
     {
-      "@type": "Question",
-      "name": "How much does DrivingSchoolCRM cost?",
-      "acceptedAnswer": {"@type": "Answer", "text": "The Free plan costs nothing, forever. Pro is ₹499/month or ₹4,999/year and adds cloud sync, push renewal reminders and up to 5 branches. Business is ₹699/month or ₹6,999/year and adds staff logins, 10 branches and unlimited customers and vehicles. Paid plans can be cancelled anytime in Google Play."}
+     "@type": "Offer",
+     "name": "Pro (monthly)",
+     "price": "499",
+     "priceCurrency": "INR",
+     "description": "Cloud sync, push renewal reminders, cloud backup, up to 5 branches, 500 customers and 2,000 vehicles.",
+     "url": "https://drivingschoolcrm.site/#pricing",
+     "availability": "https://schema.org/InStock"
     },
     {
-      "@type": "Question",
-      "name": "Can my staff use the app with their own logins?",
-      "acceptedAnswer": {"@type": "Answer", "text": "Yes, on the Business plan. Invite staff by email, and they sign in with their own Google account and see your branch's data with owner-controlled permissions."}
+     "@type": "Offer",
+     "name": "Pro (yearly)",
+     "price": "4999",
+     "priceCurrency": "INR",
+     "description": "Pro plan billed yearly.",
+     "url": "https://drivingschoolcrm.site/#pricing",
+     "availability": "https://schema.org/InStock"
     },
     {
-      "@type": "Question",
-      "name": "Can I import my existing customer data from Excel?",
-      "acceptedAnswer": {"@type": "Answer", "text": "Yes. Export your spreadsheet as CSV and import customers, vehicles and renewals directly in the app instead of retyping them."}
+     "@type": "Offer",
+     "name": "Business (monthly)",
+     "price": "699",
+     "priceCurrency": "INR",
+     "description": "Everything in Pro plus staff logins, up to 10 branches, unlimited customers and vehicles.",
+     "url": "https://drivingschoolcrm.site/#pricing",
+     "availability": "https://schema.org/InStock"
     },
     {
-      "@type": "Question",
-      "name": "Which renewals can I track?",
-      "acceptedAnswer": {"@type": "Answer", "text": "RC, FC, Insurance, PUC and Permit are built in, plus driving licence and learner's licence (LLR) expiry per customer. You can also configure your own renewal types with custom validity periods."}
+     "@type": "Offer",
+     "name": "Business (yearly)",
+     "price": "6999",
+     "priceCurrency": "INR",
+     "description": "Business plan billed yearly.",
+     "url": "https://drivingschoolcrm.site/#pricing",
+     "availability": "https://schema.org/InStock"
     },
     {
-      "@type": "Question",
-      "name": "What are WhatsApp renewal reminders?",
-      "acceptedAnswer": {"@type": "Answer", "text": "An add-on for Pro and Business plans (₹150/month or ₹1,500/year) that automatically sends WhatsApp messages to customers 7 days and 1 day before renewal expiry. It groups multiple renewals into one message per customer and is limited to 500 messages per branch per month, India-only."}
+     "@type": "Offer",
+     "name": "WhatsApp Reminders add-on (monthly)",
+     "price": "150",
+     "priceCurrency": "INR",
+     "description": "Automatic WhatsApp reminders 7 days and 1 day before expiry, grouped per customer, 500 messages per branch per month, India only. Requires Pro or Business.",
+     "url": "https://drivingschoolcrm.site/#pricing",
+     "availability": "https://schema.org/InStock"
+    },
+    {
+     "@type": "Offer",
+     "name": "WhatsApp Reminders add-on (yearly)",
+     "price": "1500",
+     "priceCurrency": "INR",
+     "description": "WhatsApp Reminders add-on billed yearly.",
+     "url": "https://drivingschoolcrm.site/#pricing",
+     "availability": "https://schema.org/InStock"
     }
-  ]
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Does DrivingSchoolCRM work without internet?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Every screen works fully offline from data stored on your phone. Pro and Business add cloud sync, so your data is backed up and available on more than one device whenever you are online."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How much does it cost?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The Free plan costs nothing, forever. Pro is ₹499/month or ₹4,999/year and adds cloud sync, push renewal reminders and up to 5 branches. Business is ₹699/month or ₹6,999/year and adds staff logins, 10 branches and unlimited customers and vehicles. Paid plans are billed through Google Play and can be cancelled anytime."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I import my existing Excel data?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Export your sheet as CSV and import customers, vehicles and renewals directly, with no retyping of years of records. If you would rather not do it yourself, our free setup enters your first 20 students for you."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which renewals can I track?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "RC, FC, Insurance, PUC and Permit are built in, plus driving licence and learner’s licence (LLR) expiry for each customer. You can also add your own renewal types, such as road tax, with their own validity period."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can my staff have their own logins?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes, on the Business plan. Invite staff by email; they sign in with their own Google account and work in your branch with owner-controlled roles."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is my data safe?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Your data lives on your phone, and on paid plans it is also backed up to the cloud with each account kept separate. You can export everything to CSV at any time, so there is no lock-in."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I cancel?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Anytime, in two taps, from your Google Play subscriptions page. Your data stays on your phone on the Free plan; nothing is deleted."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What are WhatsApp renewal reminders?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "An add-on for Pro and Business plans (₹150/month or ₹1,500/year) that automatically sends WhatsApp messages to customers 7 days and 1 day before a renewal expires. Several renewals for the same customer are grouped into one message. Fair use is 500 messages per branch per month, India only."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I use it on a computer?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Not yet. A web app for your office computer, with the dashboard, renewals, customers, vehicles, leads, payments and reports, is coming soon as the Web Access add-on. Its price will be announced when it launches. See how it looks."
+     }
+    }
+   ]
+  }
+ ]
 }
 </script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-6E0V2QKHQQ"></script>
+<script defer src="/js/main.js?v=20261221"></script>
+<script defer src="/js/interactive.js?v=20261221"></script>
 </head>
 <body>
-
-<header class="site-header">
-  <div class="container nav">
-    <a href="/" class="brand">
-      <img src="/assets/icon-192.png" alt="DrivingSchoolCRM logo" width="34" height="34">
-      DrivingSchoolCRM
-    </a>
-    <nav class="nav-links" aria-label="Primary">
-      <a href="#features">Features</a>
-      <a href="#why">Why Us</a>
-      <a href="#pricing">Pricing</a>
-      <a href="#addons">Add-ons</a>
-      <a href="/privacy-policy.html">Privacy</a>
-      <a href="/terms.html">Terms</a>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="wrap site-head__in">
+    <a class="brand" href="/"><img src="/assets/icon-192.png" alt="" width="34" height="34"><span>DrivingSchoolCRM</span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <a href="/#features">Features</a>
+      <a href="/#screens">Screens</a>
+      <a href="/#pricing">Pricing</a>
+      <a href="/web-app/">Web app</a>
+      <a href="/#faq">FAQ</a>
+      <a class="btn btn--go btn--sm js-play" data-cta="header" href="https://play.google.com/store/apps/details?id=com.driveoffice.app" rel="noopener">Get the app</a>
     </nav>
-    <div class="nav-cta">
-      <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.driveoffice.app" rel="noopener">Get<span class="long"> it on Google Play</span><span class="short-only">app</span></a>
-      <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+  </div>
+  <div class="scroll-progress" aria-hidden="true"></div>
+</header>
+<main id="main">
+
+<section class="hero" aria-labelledby="hero-h">
+  <div class="wrap hero__grid">
+    <div>
+      <h1 id="hero-h">Driving school software that never lets a renewal slip</h1>
+      <p class="lede">Customers, vehicles, LLR and licence dates, enquiries and fees in one Android app made for Indian driving schools and RTO service agents. RC, FC, insurance, PUC and permit expiries surface before they lapse, even with no internet.</p>
+      <div class="cta-row">
+        <a class="play-badge js-play" data-cta="hero" href="https://play.google.com/store/apps/details?id=com.driveoffice.app" rel="noopener"><img src="/assets/google-play-badge.png" alt="Get it on Google Play" width="646" height="250" decoding="async"></a>
+        <a class="btn btn--wa js-demo" data-cta="hero" href="https://wa.me/918300930050?text=Hi%2C%20I%20run%20a%20driving%20school.%20I'd%20like%20a%20free%20demo%20of%20DrivingSchoolCRM." rel="noopener" target="_blank"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.5L3 21l2-5.5A8.4 8.4 0 1 1 21 11.5z"/></svg>Free demo on WhatsApp</a>
+      </div>
+      <ul class="ticks">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span>Free plan, no card</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span>Free setup on WhatsApp</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span>Works offline</span></li>
+      </ul>
+    </div>
+    <div class="hero__phone">
+      <div class="phone" tabindex="0" aria-label="App screens. Hover or focus to pause the slideshow.">
+        <div class="phone__screen">
+          <div class="phone__bar"></div>
+          <div class="cycle">
+            <picture><source type="image/webp" srcset="/assets/screen-dashboard-320.webp 320w, /assets/screen-dashboard-640.webp 640w" sizes="(max-width: 560px) 244px, 280px"><img src="/assets/screen-dashboard-640.jpg" alt="Dashboard screen: counts of customers, vehicles, renewals due, expired renewals, leads and revenue this month" width="640" height="1305" loading="eager" decoding="async" fetchpriority="high"></picture>
+            <picture><source type="image/webp" srcset="/assets/screen-renewals-320.webp 320w, /assets/screen-renewals-640.webp 640w" sizes="(max-width: 560px) 244px, 280px"><img src="/assets/screen-renewals-640.jpg" alt="Renewals screen: insurance and road tax renewals with days left and Expiring Soon or Active status" width="640" height="1305" loading="lazy" decoding="async"></picture>
+            <picture><source type="image/webp" srcset="/assets/screen-vehicles-320.webp 320w, /assets/screen-vehicles-640.webp 640w" sizes="(max-width: 560px) 244px, 280px"><img src="/assets/screen-vehicles-640.jpg" alt="Vehicles screen: vehicles filtered by Active, Expiring and Expired with the next renewal for each" width="640" height="1305" loading="lazy" decoding="async"></picture>
+            <picture><source type="image/webp" srcset="/assets/screen-customers-320.webp 320w, /assets/screen-customers-640.webp 640w" sizes="(max-width: 560px) 244px, 280px"><img src="/assets/screen-customers-640.jpg" alt="Customers screen: searchable customer list with one-tap call and WhatsApp buttons" width="640" height="1305" loading="lazy" decoding="async"></picture>
+          </div>
+        </div>
+      </div>
+      <p class="cycle-caption" aria-hidden="true"><span>Dashboard</span><span>Renewals</span><span>Vehicles</span><span>Customers</span></p>
     </div>
   </div>
-</header>
+</section>
 
-<main>
-  <section class="hero">
-    <div class="container hero-grid">
-      <div>
-        <span class="eyebrow">Built for driving schools &amp; RTO service agents</span>
-        <h1>Drive your driving school business <span>smarter</span></h1>
-        <p class="lead">
-          Leads, customers, vehicles, renewals — everything in one app. Track RC, FC, Insurance,
-          PUC and Permit expiries, manage driving licence &amp; LLR records, collect payments and
-          never miss a renewal again.
-        </p>
-        <div class="hero-ctas">
-          <a href="https://play.google.com/store/apps/details?id=com.driveoffice.app" rel="noopener" aria-label="Get DrivingSchoolCRM on Google Play">
-            <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" height="64" style="height: 64px; width: auto; margin: -10px 0;">
-          </a>
-          <a class="btn btn-whatsapp js-demo" data-cta="hero" href="https://wa.me/918300930050?text=Hi%2C%20I%20run%20a%20driving%20school.%20I%27d%20like%20a%20free%20demo%20of%20DrivingSchoolCRM." rel="noopener" target="_blank">💬 Free demo on WhatsApp</a>
-        </div>
-        <p class="hero-note">Free to start · Free setup · Works offline · Cancel anytime</p>
-      </div>
-      <div class="hero-art">
-        <img src="/assets/icon-512.png" alt="DrivingSchoolCRM app icon" width="260" height="260">
-      </div>
+<section class="band band--ink" id="how-it-works" aria-labelledby="tl-h">
+  <div class="wrap">
+    <div class="head">
+      <h2 id="tl-h">Watch one vehicle’s papers run down</h2>
+      <p class="lede">Every document gets a colour from its days left: green while more than 30 days remain, amber from 30 days, red once it has expired. Seven days and one day before expiry, a WhatsApp reminder can go to the customer.</p>
     </div>
-  </section>
-
-  <section class="alt-bg" id="features">
-    <div class="container">
-      <div class="section-head">
-        <h2>Everything your driving school needs, in one place</h2>
-        <p>Replace scattered notebooks, spreadsheets and reminder apps with one CRM built specifically for driving schools and RTO service agents.</p>
-      </div>
-      <div class="grid-4">
-        <div class="card feature-card">
-          <div class="icon">👥</div>
-          <h3>Leads Management</h3>
-          <p>Capture enquiries, track follow-ups and convert leads into enrolled customers without losing track of anyone.</p>
+    <div class="tl" id="timeline" data-start="2026-12-21">
+      <div class="vehicle">
+        <div class="vehicle__top">
+          <span class="plate"><span class="plate__ind" aria-hidden="true">IND</span><span class="plate__no">TN 37 NZ 9488</span></span>
+          <span class="vehicle__who"><strong>Uma Pillai</strong>Car, private</span>
+          <span class="today">Today <strong data-today>23 Jan 2027</strong></span>
         </div>
-        <div class="card feature-card">
-          <div class="icon">🧑‍💼</div>
-          <h3>Customer Management</h3>
-          <p>A complete profile per customer — contact details, linked vehicles, licence &amp; LLR records, and payment history.</p>
-        </div>
-        <div class="card feature-card">
-          <div class="icon">🚗</div>
-          <h3>Vehicle Management</h3>
-          <p>Track every vehicle you service, its owner, and every renewal due against it in one view.</p>
-        </div>
-        <div class="card feature-card">
-          <div class="icon">📇</div>
-          <h3>Licence &amp; LLR Tracking</h3>
-          <p>Driving Licence and Learner's Licence (LLR) expiry are tracked automatically and surfaced right alongside vehicle renewals.</p>
-        </div>
-        <div class="card feature-card">
-          <div class="icon">⏰</div>
-          <h3>Renewals &amp; Reminders</h3>
-          <p>RC, FC, Insurance, PUC, Permit — configure your own renewal types and get notified before they expire.</p>
-        </div>
-        <div class="card feature-card">
-          <div class="icon">💬</div>
-          <h3>Call &amp; WhatsApp in One Tap</h3>
-          <p>Reach a customer about an expiring renewal with a pre-filled WhatsApp message or a direct call — no copy-pasting numbers.</p>
-        </div>
-        <div class="card feature-card">
-          <div class="icon">💳</div>
-          <h3>Fee &amp; Payment Tracking</h3>
-          <p>Record payments against customers and services, and see your monthly revenue at a glance on the dashboard.</p>
-        </div>
-        <div class="card feature-card">
-          <div class="icon">📊</div>
-          <h3>Reports &amp; Dashboard</h3>
-          <p>Live counts for customers, vehicles, due and expired renewals, leads and monthly revenue — no manual tallying.</p>
-        </div>
-        <div class="card feature-card">
-          <div class="icon">💬</div>
-          <h3>WhatsApp Renewal Reminders</h3>
-          <p>Automatic WhatsApp reminders to customers 7 days and 1 day before renewal expiry — one grouped message per customer, India-only. Add-on to Pro & Business plans.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="why">
-    <div class="container">
-      <div class="section-head">
-        <h2>Why driving schools choose DrivingSchoolCRM</h2>
-        <p>Designed around how a driving school or RTO agent actually works day to day.</p>
-      </div>
-      <div class="grid-2">
-        <div>
-          <div class="benefit-row">
-            <span class="tick">✓</span>
-            <div>
-              <h4>Works fully offline</h4>
-              <p>No internet at your office? No problem. Every screen works from data stored on your device — nothing waits on a network call.</p>
-            </div>
-          </div>
-          <div class="benefit-row">
-            <span class="tick">✓</span>
-            <div>
-              <h4>Stay compliant, automatically</h4>
-              <p>Renewal and licence expiry dates are calculated the moment you open the app — no separate spreadsheet to keep updated.</p>
-            </div>
-          </div>
-          <div class="benefit-row">
-            <span class="tick">✓</span>
-            <div>
-              <h4>Never miss a renewal</h4>
-              <p>Expiring and expired documents are flagged on your dashboard and in the Renewals tab, sorted by urgency.</p>
-            </div>
-          </div>
-        </div>
-        <div>
-          <div class="benefit-row">
-            <span class="tick">✓</span>
-            <div>
-              <h4>Multiple branches, one account</h4>
-              <p>Running more than one branch? Switch between them and keep each branch's customers, vehicles and staff separate.</p>
-            </div>
-          </div>
-          <div class="benefit-row">
-            <span class="tick">✓</span>
-            <div>
-              <h4>Cloud backup with Pro</h4>
-              <p>Upgrade to sync your data to the cloud, back it up, and access it from more than one device.</p>
-            </div>
-          </div>
-          <div class="benefit-row">
-            <span class="tick">✓</span>
-            <div>
-              <h4>Import your existing data</h4>
-              <p>Already tracking customers in a spreadsheet? Import them directly via CSV instead of typing everything again.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="setup">
-    <div class="container">
-      <div class="setup-card">
-        <div>
-          <span class="eyebrow">Free setup for new schools</span>
-          <h2>We set it up for you — free</h2>
-          <p>No time for data entry? Send us your student list (Excel, or even a photo of your register) on WhatsApp. We'll enter your first 20 students and their LLR / licence dates, then show you the app on a 15-minute call.</p>
-          <ul>
-            <li>✓ Free 15-minute demo on WhatsApp or phone, in Tamil or English</li>
-            <li>✓ First 20 students entered for you</li>
-            <li>✓ Help moving your old Excel data in</li>
-          </ul>
-        </div>
-        <div class="setup-cta">
-          <a class="btn btn-whatsapp btn-lg js-demo" data-cta="setup" href="https://wa.me/918300930050?text=Hi%2C%20I%27d%20like%20the%20free%20setup%20for%20my%20driving%20school." rel="noopener" target="_blank">💬 Get free setup</a>
-          <p class="setup-note">Or call / WhatsApp <a class="js-demo" data-cta="setup-tel" href="tel:+918300930050">+91 83009 30050</a></p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="alt-bg" id="pricing">
-    <div class="container">
-      <div class="section-head">
-        <h2>Simple pricing that grows with your school</h2>
-        <p>Start free, no card required. Upgrade when you need more — cancel anytime in Google Play.</p>
-      </div>
-      <div class="grid-3">
-        <div class="pricing-card">
-          <h3>Free</h3>
-          <p class="price">₹0, forever</p>
-          <ul>
-            <li>✓ 25 customers &amp; 25 vehicles</li>
-            <li>✓ 1 branch</li>
-            <li>✓ Renewals, leads &amp; payments tracking</li>
-            <li>✓ Licence &amp; LLR expiry tracking</li>
-            <li>✓ Works fully offline, single device</li>
-            <li>✓ Manual backup &amp; restore</li>
-          </ul>
-          <a class="btn btn-outline" href="https://play.google.com/store/apps/details?id=com.driveoffice.app" rel="noopener">Get it on Google Play</a>
-        </div>
-        <div class="pricing-card highlight">
-          <span class="pricing-badge">Most Popular</span>
-          <h3>Pro</h3>
-          <p class="price"><strong>₹499/month</strong> or ₹4,999/year (save 2 months)</p>
-          <ul>
-            <li>✓ 500 customers &amp; 2,000 vehicles</li>
-            <li>✓ Up to 5 branches</li>
-            <li>✓ Cloud sync &amp; multi-device access</li>
-            <li>✓ Push renewal reminders</li>
-            <li>✓ Automatic cloud backup</li>
-            <li>✓ Reports &amp; dashboard</li>
-          </ul>
-          <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.driveoffice.app" rel="noopener">Get it on Google Play</a>
-        </div>
-        <div class="pricing-card">
-          <h3>Business</h3>
-          <p class="price"><strong>₹699/month</strong> or ₹6,999/year (save 2 months)</p>
-          <ul>
-            <li>✓ Everything in Pro</li>
-            <li>✓ Unlimited customers &amp; vehicles</li>
-            <li>✓ Up to 10 branches</li>
-            <li>✓ Team members &amp; staff logins</li>
-            <li>✓ Advanced, branch-wise reports</li>
-            <li>✓ Priority support</li>
-          </ul>
-          <a class="btn btn-outline" href="https://play.google.com/store/apps/details?id=com.driveoffice.app" rel="noopener">Get it on Google Play</a>
-        </div>
-      </div>
-      <p style="text-align: center; font-size: 13.5px; color: #64748B; margin-top: 18px;">
-        Billed through Google Play. Subscriptions renew automatically and can be cancelled anytime from your Play Store account.
-      </p>
-    </div>
-  </section>
-
-  <section id="addons">
-    <div class="container">
-      <div class="section-head">
-        <h2>Boost your workflow with add-ons</h2>
-        <p>Supercharge your Pro or Business plan with powerful add-ons.</p>
-      </div>
-      <div class="grid-1">
-        <div class="pricing-card addon-card">
-          <div class="addon-header">
-            <div>
-              <h3>WhatsApp Renewal Reminders</h3>
-              <p class="price"><strong>₹150/month</strong> or ₹1,500/year (save 2 months)</p>
-            </div>
-            <div class="icon">💬</div>
-          </div>
-          <p style="margin: 16px 0; color: #475569;">Automatically send WhatsApp renewal reminders to your customers — one grouped message per customer, so they get everything in a single notification. Available for Pro and Business plans, India-only.</p>
-          <ul>
-            <li>✓ Automatic reminders 7 days & 1 day before expiry</li>
-            <li>✓ One grouped WhatsApp message per customer</li>
-            <li>✓ RC, FC, Insurance, PUC, Permit & Licence renewals covered</li>
-            <li>✓ Fair use: 500 messages per branch per month</li>
-            <li>✓ India-only — requires Pro or Business plan</li>
-          </ul>
-          <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.driveoffice.app" rel="noopener">Get it on Google Play</a>
-          <p style="text-align: center; font-size: 12.5px; color: #64748B; margin-top: 14px;">
-            Requires an active Pro or Business subscription. Billed through Google Play.
-          </p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="faq">
-    <div class="container">
-      <div class="section-head">
-        <h2>Frequently asked questions</h2>
-      </div>
-      <div class="grid-2">
-        <div>
-          <div class="benefit-row">
-            <span class="tick">?</span>
-            <div>
-              <h4>Does it work without internet?</h4>
-              <p>Yes — every screen works fully offline. Pro and Business add cloud sync so your data is backed up and available on multiple devices whenever you're online.</p>
-            </div>
-          </div>
-          <div class="benefit-row">
-            <span class="tick">?</span>
-            <div>
-              <h4>Can I import my existing Excel data?</h4>
-              <p>Yes. Export your sheet as CSV and import customers, vehicles and renewals directly — no retyping years of records.</p>
-            </div>
-          </div>
-          <div class="benefit-row">
-            <span class="tick">?</span>
-            <div>
-              <h4>Which renewals can I track?</h4>
-              <p>RC, FC, Insurance, PUC and Permit are built in, plus driving licence and LLR expiry per customer — and you can add your own renewal types with custom validity periods.</p>
-            </div>
-          </div>
-        </div>
-        <div>
-          <div class="benefit-row">
-            <span class="tick">?</span>
-            <div>
-              <h4>Can my staff have their own logins?</h4>
-              <p>On the Business plan, invite staff by email — they sign in with their own Google account and work in your branch with owner-controlled roles.</p>
-            </div>
-          </div>
-          <div class="benefit-row">
-            <span class="tick">?</span>
-            <div>
-              <h4>Is my data safe?</h4>
-              <p>Your data lives on your device, and on paid plans it's additionally backed up to the cloud with per-account isolation. You can export everything to CSV at any time — no lock-in.</p>
-            </div>
-          </div>
-          <div class="benefit-row">
-            <span class="tick">?</span>
-            <div>
-              <h4>How do I cancel?</h4>
-              <p>Anytime, in two taps, from your Google Play subscriptions page. Your data stays intact on the Free plan — nothing is deleted.</p>
-            </div>
-          </div>
-          <div class="benefit-row">
-            <span class="tick">?</span>
-            <div>
-              <h4>What are WhatsApp renewal reminders?</h4>
-              <p>An add-on for Pro and Business plans that automatically sends WhatsApp messages to customers 7 days and 1 day before renewal expiry. It groups multiple renewals into one message per customer and is limited to 500 messages per branch per month, India-only.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="alt-bg">
-    <div class="container" style="text-align: center;">
-      <div class="section-head">
-        <h2>Run your driving school from your pocket</h2>
-        <p>Join driving schools across India managing renewals, customers and payments in one app.</p>
-      </div>
-      <div class="final-ctas">
-        <a class="play-badge" href="https://play.google.com/store/apps/details?id=com.driveoffice.app" rel="noopener" aria-label="Get DrivingSchoolCRM on Google Play">
-          <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" height="80" style="height: 80px; width: auto;">
-        </a>
-        <a class="btn btn-whatsapp btn-lg js-demo" data-cta="footer-cta" href="https://wa.me/918300930050?text=Hi%2C%20I%20run%20a%20driving%20school.%20I%27d%20like%20a%20free%20demo%20of%20DrivingSchoolCRM." rel="noopener" target="_blank">💬 Talk to us on WhatsApp</a>
-      </div>
-    </div>
-  </section>
-</main>
-
-<a class="wa-float js-demo" data-cta="float" href="https://wa.me/918300930050?text=Hi%2C%20I%20run%20a%20driving%20school.%20I%27d%20like%20a%20free%20demo%20of%20DrivingSchoolCRM." rel="noopener" target="_blank" aria-label="Chat with us on WhatsApp">💬 Free demo</a>
-
-<footer class="site-footer">
-  <div class="container">
-    <div class="footer-grid">
-      <div>
-        <a href="/" class="brand" style="margin-bottom: 10px;">
-          <img src="/assets/icon-192.png" alt="DrivingSchoolCRM logo" width="34" height="34">
-          DrivingSchoolCRM
-        </a>
-        <p style="font-size: 14px; max-width: 320px;">
-          Offline-first CRM for driving schools and RTO service agents — leads, customers, vehicles, renewals, licences and payments in one app.
-        </p>
-      </div>
-      <div>
-        <h4>Product</h4>
-        <ul>
-          <li><a href="#features">Features</a></li>
-          <li><a href="#pricing">Pricing</a></li>
-          <li><a href="#faq">FAQ</a></li>
-          <li><a href="https://play.google.com/store/apps/details?id=com.driveoffice.app" rel="noopener">Get it on Google Play</a></li>
+        <ul class="docs">
+          <li data-doc="ins" data-offset="40"><span class="doc-name">Insurance<span class="doc-date">Expires <time datetime="2027-01-30">30 Jan 2027</time></span></span><span class="chip chip--expiring">7 days left</span></li>
+          <li data-doc="fc" data-offset="62"><span class="doc-name">FC (fitness)<span class="doc-date">Expires <time datetime="2027-02-21">21 Feb 2027</time></span></span><span class="chip chip--expiring">29 days left</span></li>
+          <li data-doc="puc" data-offset="-2"><span class="doc-name">PUC<span class="doc-date">Expires <time datetime="2026-12-19">19 Dec 2026</time></span></span><span class="chip chip--expired">Expired 35 days ago</span></li>
+          <li data-doc="rc" data-offset="1100"><span class="doc-name">RC<span class="doc-date">Expires <time datetime="2029-12-25">25 Dec 2029</time></span></span><span class="chip chip--active">1067 days left</span></li>
         </ul>
+        <div class="track" aria-hidden="true">
+          <div class="track__in">
+            <div class="track__rail"></div>
+            <div class="track__mark m30"><span>30 days</span></div>
+            <div class="track__mark m7"><span>7 days</span></div>
+            <div class="track__mark m1"><span>1 day</span></div>
+            <div class="track__pos" data-pos><span class="track__dot"></span></div>
+          </div>
+        </div>
+        <button class="btn btn--line btn--sm tl-toggle js-only" type="button" data-tl-toggle aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 5v14M16 5v14"/></svg><span>Pause</span></button>
       </div>
       <div>
-        <h4>Legal</h4>
+        <div class="chat" aria-label="WhatsApp reminder preview">
+          <div class="chat__in">
+            <div class="chat__head"><i aria-hidden="true">DS</i><span>Your driving school<small>WhatsApp reminder</small></span></div>
+            <div class="chat__body" data-chat>
+              <p class="chat__sys">Reminders arrive here 7 days and 1 day before expiry</p>
+              <p class="bubble" data-bubble="7">Hi Uma, this is a reminder that your vehicle TN 37 NZ 9488's Insurance is expiring on 30 Jan 2027. Please contact us to renew it at the earliest.<time>9:00 am</time></p>
+              <p class="bubble" data-bubble="1" hidden>Hi Uma, this is a reminder that your vehicle TN 37 NZ 9488's Insurance is expiring on 30 Jan 2027. Please contact us to renew it at the earliest.<time>9:00 am</time></p>
+            </div>
+          </div>
+        </div>
+        <p class="chat-note">Wording from the app’s one-tap WhatsApp button. The automatic add-on sends one grouped message per customer that names your school.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="features" aria-labelledby="feat-h">
+  <div class="wrap" data-reveal>
+    <div class="head">
+      <h2 id="feat-h">What the app keeps track of</h2>
+      <p class="lede">The same three things every driving school office juggles: the paperwork, the people and the money.</p>
+    </div>
+    <div class="register">
+      <div class="register__col reveal">
+        <h3>Documents and dates</h3>
+        <div class="item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M8 2v4M16 2v4M3 10h18"/><path d="M12 14v3l2 1"/></svg><div><h4>Vehicle renewals</h4><p>RC, FC, insurance, PUC and permit built in. Add your own types, like road tax, with a validity period that fills in the expiry date for you.</p></div></div>
+        <div class="item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2" y="5" width="20" height="14" rx="2"/><circle cx="8" cy="12" r="2.5"/><path d="M13 10h5M13 14h4"/></svg><div><h4>Licence and LLR</h4><p>Learner’s licence number, issue and expiry, test date and result, and the driving licence’s own expiry, per customer.</p></div></div>
+        <div class="item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg><div><h4>Reminders</h4><p>Push reminders at 9:00 AM on the days you choose (Pro and Business), and an optional WhatsApp add-on that messages the customer.</p></div></div>
+      </div>
+      <div class="register__col reveal">
+        <h3>People</h3>
+        <div class="item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg><div><h4>Customers</h4><p>One page per customer with contact details, linked vehicles, licence and LLR records, and payment history.</p></div></div>
+        <div class="item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 4h18l-7 8v6l-4 2v-8z"/></svg><div><h4>Leads</h4><p>Save every walk-in and phone enquiry with a follow-up date, then convert it into a customer in one tap.</p></div></div>
+        <div class="item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.5L3 21l2-5.5A8.4 8.4 0 1 1 21 11.5z"/></svg><div><h4>Call or WhatsApp in one tap</h4><p>Open WhatsApp with the reminder already written, or ring the customer, straight from the renewal.</p></div></div>
+      </div>
+      <div class="register__col reveal">
+        <h3>Money and records</h3>
+        <div class="item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 4h12M6 9h12M6 4h3a5 5 0 0 1 0 10H6l8 7"/></svg><div><h4>Fees and payments</h4><p>Record payments against customers and services, see pending balances, and this month’s revenue on the dashboard.</p></div></div>
+        <div class="item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 3v18h18"/><path d="M8 17v-6M13 17V7M18 17v-4"/></svg><div><h4>Reports</h4><p>Customers, renewals, payments and leads, exported as PDF or CSV that opens in Excel.</p></div></div>
+        <div class="item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="4" y="3" width="16" height="18" rx="1"/><path d="M9 7h1M14 7h1M9 11h1M14 11h1M10 21v-4h4v4"/></svg><div><h4>Branches and staff</h4><p>Keep each branch’s customers and vehicles separate. Business adds staff logins with owner-controlled roles.</p></div></div>
+      </div>
+    </div>
+    <p class="see-also">Read more: <a href="/driving-school-software/">driving school software</a>, <a href="/rto-agent-software/">software for RTO agents</a>, <a href="/vehicle-renewal-reminders/">vehicle renewal reminders</a> and the <a href="/licence-llr-expiry-tracker/">licence and LLR expiry tracker</a>.</p>
+  </div>
+</section>
+
+<section class="band band--wash" id="screens" aria-labelledby="screens-h">
+  <div class="wrap" data-reveal>
+    <div class="head">
+      <h2 id="screens-h">See every screen</h2>
+      <p class="lede">Real screens from the Android app. Customer numbers are masked.</p>
+    </div>
+    <ul class="gallery">
+      <li class="reveal"><figure><div class="phone phone--sm"><div class="phone__screen"><div class="phone__bar"></div><picture><source type="image/webp" srcset="/assets/screen-dashboard-320.webp 320w, /assets/screen-dashboard-640.webp 640w" sizes="(max-width: 860px) 236px, 220px"><img src="/assets/screen-dashboard-640.jpg" alt="Dashboard with totals for customers, vehicles, renewals due, expired renewals, leads and monthly revenue, plus LLR and licence expiring soon" width="640" height="1305" loading="lazy" decoding="async"></picture></div></div><figcaption><h3>Dashboard</h3><p>Renewals due, expired ones, leads and this month’s revenue the moment you open the app, with LLR and licences expiring in the next 30 days below.</p></figcaption></figure></li>
+      <li class="reveal"><figure><div class="phone phone--sm"><div class="phone__screen"><div class="phone__bar"></div><picture><source type="image/webp" srcset="/assets/screen-renewals-320.webp 320w, /assets/screen-renewals-640.webp 640w" sizes="(max-width: 860px) 236px, 220px"><img src="/assets/screen-renewals-640.jpg" alt="Renewals list filtered by type, each with expiry date, days left, status and call and WhatsApp buttons" width="640" height="1305" loading="lazy" decoding="async"></picture></div></div><figcaption><h3>Renewals</h3><p>Every renewal with its expiry date and days left, filterable by type. Call or WhatsApp the owner from the row.</p></figcaption></figure></li>
+      <li class="reveal"><figure><div class="phone phone--sm"><div class="phone__screen"><div class="phone__bar"></div><picture><source type="image/webp" srcset="/assets/screen-vehicles-320.webp 320w, /assets/screen-vehicles-640.webp 640w" sizes="(max-width: 860px) 236px, 220px"><img src="/assets/screen-vehicles-640.jpg" alt="Vehicles list with Active, Expiring and Expired filters and the next renewal for each vehicle" width="640" height="1305" loading="lazy" decoding="async"></picture></div></div><figcaption><h3>Vehicles</h3><p>Search by registration, type or owner. The edge colour shows at a glance which vehicle needs attention.</p></figcaption></figure></li>
+      <li class="reveal"><figure><div class="phone phone--sm"><div class="phone__screen"><div class="phone__bar"></div><picture><source type="image/webp" srcset="/assets/screen-customers-320.webp 320w, /assets/screen-customers-640.webp 640w" sizes="(max-width: 860px) 236px, 220px"><img src="/assets/screen-customers-640.jpg" alt="Customer list with search by name, mobile or city and one-tap call and WhatsApp buttons" width="640" height="1305" loading="lazy" decoding="async"></picture></div></div><figcaption><h3>Customers</h3><p>Find anyone by name, mobile or city. The badge shows how many vehicles a customer has with you.</p></figcaption></figure></li>
+    </ul>
+  </div>
+</section>
+
+<section class="band" id="simulator" aria-labelledby="sim-h">
+  <div class="wrap">
+    <div class="head">
+      <h2 id="sim-h">When would your customer hear from you?</h2>
+      <p class="lede">Enter a vehicle and an expiry date to preview how the app treats it: its status today, the days reminders go out, and the WhatsApp message it writes for you.</p>
+    </div>
+    <div class="tool">
+      <form class="tool__form" id="sim-form" novalidate>
+        <div class="field-row">
+          <div class="field"><label for="sim-reg">Vehicle number</label><input id="sim-reg" name="reg" type="text" value="TN 37 NZ 9488" maxlength="14" autocomplete="off" autocapitalize="characters" spellcheck="false"></div>
+          <div class="field"><label for="sim-name">Customer’s first name <span class="hint">Optional</span></label><input id="sim-name" name="name" type="text" value="Uma" maxlength="30" autocomplete="off"></div>
+        </div>
+        <div class="field"><label for="sim-doc">Document</label>
+          <select id="sim-doc" name="doc">
+            <option value="Insurance" selected>Insurance</option>
+            <option value="PUC">PUC</option>
+            <option value="FC">FC (fitness certificate)</option>
+            <option value="RC">RC (registration)</option>
+            <option value="Permit">Permit</option>
+            <option value="Driving Licence" data-personal="1">Driving licence</option>
+            <option value="Learner's Licence (LLR)" data-personal="1">Learner’s licence (LLR)</option>
+          </select>
+        </div>
+        <div class="field"><label for="sim-date">Expiry date</label><input id="sim-date" name="date" type="date" value="2027-01-20" required></div>
+        <p class="fineprint no-js-only">This preview needs JavaScript. The example on the right shows an insurance policy expiring 30 days from 21 Dec 2026.</p>
+      </form>
+      <div class="tool__out" id="sim-out" aria-live="polite">
+        <div class="out-plate"><span class="plate"><span class="plate__ind" aria-hidden="true">IND</span><span class="plate__no" data-sim="plate">TN 37 NZ 9488</span></span><span class="chip chip--expiring" data-sim="chip">30 days left</span></div>
+        <p class="out-title" data-sim="status">Insurance expires on 20 Jan 2027. It already shows as Expiring soon.</p>
+        <ul class="when" data-sim="when">
+          <li><time>21 Dec 2026</time><span>Moves to Expiring soon on your dashboard and Renewals tab</span></li>
+          <li><time>13 Jan 2027</time><span>9:00 AM push reminder to you, and a WhatsApp reminder to the customer with the add-on</span></li>
+          <li><time>19 Jan 2027</time><span>Second push reminder and WhatsApp reminder, one day before</span></li>
+          <li><time>20 Jan 2027</time><span>Expiry day. From tomorrow it shows as Expired in red</span></li>
+        </ul>
+        <p class="out-title">The WhatsApp message the app writes for you</p>
+        <div class="wa-preview"><p class="bubble" data-sim="msg">Hi Uma, this is a reminder that your vehicle TN 37 NZ 9488's Insurance is expiring on 20 Jan 2027. Please contact us to renew it at the earliest.</p></div>
+        <p class="fineprint">A preview of the app’s behaviour, not a live booking. Push reminders come with Pro and Business and you choose the days (30, 14, 7, 3 or 1 before) in reminder settings; shown here with the default 7 and 1. The WhatsApp add-on always sends 7 days and 1 day before.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band band--wash" id="why" aria-labelledby="why-h">
+  <div class="wrap">
+    <div class="head">
+      <h2 id="why-h">What changes when the register moves into your phone</h2>
+      <p class="lede">Built around how a driving school or RTO agent’s day actually runs.</p>
+    </div>
+    <table class="versus">
+      <thead><tr><th scope="col">Task</th><th scope="col">Notebook or Excel</th><th scope="col">DrivingSchoolCRM</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Who is due this week?</th><td data-label="Notebook or Excel">Flip pages or sort a sheet, every time</td><td data-label="DrivingSchoolCRM">Expiring and expired documents are counted on the dashboard and sorted by urgency</td></tr>
+        <tr><th scope="row">Telling the customer</th><td data-label="Notebook or Excel">Copy the number, type the message</td><td data-label="DrivingSchoolCRM">One tap opens WhatsApp with the reminder already written</td></tr>
+        <tr><th scope="row">LLR running out</th><td data-label="Notebook or Excel">Found out when the student calls</td><td data-label="DrivingSchoolCRM">LLR expiring in the next 30 days is listed on the dashboard</td></tr>
+        <tr><th scope="row">No internet at the office</th><td data-label="Notebook or Excel">Cloud sheets stop loading</td><td data-label="DrivingSchoolCRM">Every screen works offline from data on the phone</td></tr>
+        <tr><th scope="row">A second branch</th><td data-label="Notebook or Excel">A second notebook</td><td data-label="DrivingSchoolCRM">Switch branches; each keeps its own customers, vehicles and staff</td></tr>
+        <tr><th scope="row">Phone lost or replaced</th><td data-label="Notebook or Excel">Records gone</td><td data-label="DrivingSchoolCRM">Pro and Business back up to the cloud; Free has manual backup and restore</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="band" id="setup" aria-labelledby="setup-h">
+  <div class="wrap setup">
+    <div>
+      <h2 id="setup-h">We set it up for you, free</h2>
+      <p class="lede">No time for data entry? Send us your student list on WhatsApp, as Excel or even a photo of your register.</p>
+      <ol>
+        <li>Free 15-minute demo on WhatsApp or phone, in Tamil or English</li>
+        <li>We enter your first 20 students and their LLR and licence dates</li>
+        <li>We help you move your old Excel data in</li>
+      </ol>
+    </div>
+    <div class="setup__cta">
+      <a class="btn btn--wa js-demo" data-cta="setup" href="https://wa.me/918300930050?text=Hi%2C%20I'd%20like%20the%20free%20setup%20for%20my%20driving%20school." rel="noopener" target="_blank"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.5L3 21l2-5.5A8.4 8.4 0 1 1 21 11.5z"/></svg>Get free setup on WhatsApp</a>
+      <p class="small muted gap-top">Or call or WhatsApp <a class="js-demo" data-cta="setup-tel" href="tel:+918300930050">+91 83009 30050</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="band band--wash" id="calculator" aria-labelledby="calc-h">
+  <div class="wrap">
+    <div class="head">
+      <h2 id="calc-h">What are missed renewals costing you?</h2>
+      <p class="lede">Every renewal a customer forgets, or gets done somewhere else, is a fee you never see. Put in your own numbers.</p>
+    </div>
+    <div class="tool">
+      <form class="tool__form" id="calc-form" novalidate>
+        <div class="field"><label for="calc-veh">Vehicles you look after</label><input id="calc-veh" name="vehicles" type="number" inputmode="numeric" min="1" max="100000" step="1" value="150"></div>
+        <div class="field"><label for="calc-fee">Your average fee per renewal (₹)</label><input id="calc-fee" name="fee" type="number" inputmode="numeric" min="0" max="100000" step="10" value="300"></div>
+        <div class="field"><label for="calc-miss">Renewals you miss today <output id="calc-miss-out" for="calc-miss">10%</output></label><input id="calc-miss" name="missed" type="range" min="0" max="50" step="1" value="10"></div>
+        <p class="fineprint no-js-only">The calculator needs JavaScript. The example uses 150 vehicles, ₹300 a renewal and 10% missed.</p>
+      </form>
+      <div class="tool__out" aria-live="polite">
+        <p class="out-title">Fees missed in a year, by your numbers</p>
+        <p class="calc-result" id="calc-result">₹4,500</p>
+        <ul class="calc-break" id="calc-break">
+          <li>150 vehicles × 1 renewal a year = 150 renewals</li>
+          <li>10% missed = 15 renewals</li>
+          <li>15 × ₹300 = ₹4,500</li>
+        </ul>
+        <p class="fineprint">An illustrative estimate from the numbers you enter, counting one renewal per vehicle per year. Most vehicles have several (insurance, PUC, FC, permit), so your real figure may be higher or lower. It is not a promise of income.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="pricing" aria-labelledby="price-h">
+  <div class="wrap">
+    <div class="head">
+      <h2 id="price-h">Simple pricing that grows with your school</h2>
+      <p class="lede">Start free, no card required. Upgrade when you need more and cancel anytime in Google Play.</p>
+    </div>
+    <form class="picker js-only" id="picker" novalidate aria-labelledby="picker-h" data-wa="https://wa.me/918300930050?text=Hi%2C%20we%20have%20more%20than%2010%20branches.%20Which%20DrivingSchoolCRM%20plan%20fits%20us%3F">
+      <h3 class="visually-hidden" id="picker-h">Find your plan</h3>
+      <div class="field"><label for="pk-cust">Customers</label><input id="pk-cust" type="number" inputmode="numeric" min="0" value="40"></div>
+      <div class="field"><label for="pk-veh">Vehicles</label><input id="pk-veh" type="number" inputmode="numeric" min="0" value="60"></div>
+      <div class="field"><label for="pk-br">Branches</label><input id="pk-br" type="number" inputmode="numeric" min="1" value="1"></div>
+      <fieldset class="field"><legend>Staff logins?</legend><div class="seg"><label><input type="radio" name="pk-staff" value="no" checked><span>No</span></label><label><input type="radio" name="pk-staff" value="yes"><span>Yes</span></label></div></fieldset>
+      <fieldset class="field"><legend>More than one phone?</legend><div class="seg"><label><input type="radio" name="pk-multi" value="no" checked><span>No</span></label><label><input type="radio" name="pk-multi" value="yes"><span>Yes</span></label></div></fieldset>
+      <p class="picker-out" id="picker-out" aria-live="polite"></p>
+    </form>
+    <div class="plans">
+      <div class="plan" data-plan="free">
+        <span class="fit">Fits your answers</span>
+        <h3>Free</h3>
+        <p class="price">₹0 <small>forever</small></p>
+        <p class="alt">One phone, fully offline</p>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span>25 customers &amp; 25 vehicles</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span>1 branch</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span>Renewals, leads &amp; payments tracking</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span>Licence &amp; LLR expiry tracking</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span>Works fully offline, single device</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span>Manual backup &amp; restore</span></li>
+        </ul>
+        <a class="btn btn--line js-play" data-cta="plan-free" href="https://play.google.com/store/apps/details?id=com.driveoffice.app" rel="noopener">Get it on Google Play</a>
+      </div>
+      <div class="plan" data-plan="pro">
+        <span class="fit">Fits your answers</span>
+        <h3>Pro</h3>
+        <p class="price">₹499 <small>/ month</small></p>
+        <p class="alt">or ₹4,999/year (save 2 months)</p>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span>500 customers &amp; 2,000 vehicles</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span>Up to 5 branches</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span>Cloud sync &amp; multi-device access</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span>Push renewal reminders</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span>Automatic cloud backup</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span>Reports &amp; dashboard</span></li>
+        </ul>
+        <a class="btn btn--go js-play" data-cta="plan-pro" href="https://play.google.com/store/apps/details?id=com.driveoffice.app" rel="noopener">Get it on Google Play</a>
+      </div>
+      <div class="plan" data-plan="business">
+        <span class="fit">Fits your answers</span>
+        <h3>Business</h3>
+        <p class="price">₹699 <small>/ month</small></p>
+        <p class="alt">or ₹6,999/year (save 2 months)</p>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span>Everything in Pro</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span>Unlimited customers &amp; vehicles</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span>Up to 10 branches</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span>Team members &amp; staff logins</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span>Advanced, branch-wise reports</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span>Priority support</span></li>
+        </ul>
+        <a class="btn btn--line js-play" data-cta="plan-business" href="https://play.google.com/store/apps/details?id=com.driveoffice.app" rel="noopener">Get it on Google Play</a>
+      </div>
+    </div>
+    <p class="billing-note">Billed through Google Play. Subscriptions renew automatically and can be cancelled anytime from your Play Store account.</p>
+  </div>
+</section>
+
+<section class="band band--wash" id="addons" aria-labelledby="addons-h">
+  <div class="wrap">
+    <div class="head">
+      <h2 id="addons-h">Add-ons</h2>
+      <p class="lede">Extras for Pro and Business plans.</p>
+    </div>
+    <div class="addons">
+      <div class="addon">
+        <h3>WhatsApp renewal reminders</h3>
+        <p class="price">₹150 <small>/ month, or ₹1,500/year (save 2 months)</small></p>
+        <p>Automatically send WhatsApp renewal reminders to your customers, one grouped message per customer so they get everything in a single notification.</p>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span>Automatic reminders 7 days &amp; 1 day before expiry</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span>One grouped WhatsApp message per customer</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span>RC, FC, Insurance, PUC, Permit &amp; Licence renewals covered</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span>Fair use: 500 messages per branch per month</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span>India only; requires Pro or Business plan</span></li>
+        </ul>
+        <a class="btn btn--go js-play" data-cta="addon-wa" href="https://play.google.com/store/apps/details?id=com.driveoffice.app" rel="noopener">Get it on Google Play</a>
+        <p class="small muted gap-top">Requires an active Pro or Business subscription. Billed through Google Play.</p>
+      </div>
+      <div class="addon">
+        <h3>Web Access <span class="tag tag--soon">Coming soon</span></h3>
+        <p class="price"><small>Price announced at launch</small></p>
+        <p>Use DrivingSchoolCRM on your office computer: a bigger screen for the dashboard, renewals, customers, vehicles, leads, payments and reports, with the same records as your phone.</p>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span>Full-width renewals table with search and filters</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span>Reports for this month, last 3 months, this year or all time</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span>CSV export of customers, renewals, payments and leads</span></li>
+        </ul>
+        <div class="cta-row">
+          <a class="btn btn--line" href="/web-app/">See how it looks</a>
+          <a class="btn btn--wa js-demo" data-cta="web-notify" href="https://wa.me/918300930050?text=Hi%2C%20please%20tell%20me%20when%20Web%20Access%20(DrivingSchoolCRM%20on%20a%20computer)%20is%20available." rel="noopener" target="_blank"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.5L3 21l2-5.5A8.4 8.4 0 1 1 21 11.5z"/></svg>Get notified</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band band--ink" id="web" aria-labelledby="web-h">
+  <div class="wrap web" data-reveal>
+    <div>
+      <h2 id="web-h">On your computer too, coming soon</h2>
+      <p class="lede">The web app shows the records your phones already sync, laid out for a big screen: what needs a call today, and the money that came in.</p>
+      <div class="cta-row"><a class="btn btn--go" href="/web-app/">See the web app</a><a class="btn btn--line js-demo" data-cta="web-notify-2" href="https://wa.me/918300930050?text=Hi%2C%20please%20tell%20me%20when%20Web%20Access%20(DrivingSchoolCRM%20on%20a%20computer)%20is%20available." rel="noopener" target="_blank">Get notified</a></div>
+    </div>
+    <figure class="reveal flush">
+      <div class="browser"><div class="browser__bar" aria-hidden="true"><i></i><i></i><i></i><span>Dashboard</span></div>
+        <picture><source type="image/webp" srcset="/assets/web-dashboard-720.webp 720w, /assets/web-dashboard-1280.webp 1280w" sizes="(max-width: 860px) 100vw, 680px"><img src="/assets/web-dashboard-1280.jpg" alt="Web app dashboard with expiring and expired counts, revenue this month, open leads, a needs-attention renewals table and recent payments" width="1280" height="710" loading="lazy" decoding="async"></picture>
+      </div>
+      <figcaption class="sample-note">Sample data for a fictional school. Web Access is not on sale yet.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="band" id="faq" aria-labelledby="faq-h">
+  <div class="wrap">
+    <div class="head"><h2 id="faq-h">Frequently asked questions</h2></div>
+    <div class="faq" id="faq-list">
+  <details>
+    <summary>Does DrivingSchoolCRM work without internet?</summary>
+    <div class="answer"><p>Yes. Every screen works fully offline from data stored on your phone. Pro and Business add cloud sync, so your data is backed up and available on more than one device whenever you are online.</p></div>
+  </details>
+  <details>
+    <summary>How much does it cost?</summary>
+    <div class="answer"><p>The Free plan costs nothing, forever. Pro is ₹499/month or ₹4,999/year and adds cloud sync, push renewal reminders and up to 5 branches. Business is ₹699/month or ₹6,999/year and adds staff logins, 10 branches and unlimited customers and vehicles. Paid plans are billed through Google Play and can be cancelled anytime.</p></div>
+  </details>
+  <details>
+    <summary>Can I import my existing Excel data?</summary>
+    <div class="answer"><p>Yes. Export your sheet as CSV and import customers, vehicles and renewals directly, with no retyping of years of records. If you would rather not do it yourself, our free setup enters your first 20 students for you.</p></div>
+  </details>
+  <details>
+    <summary>Which renewals can I track?</summary>
+    <div class="answer"><p>RC, FC, Insurance, PUC and Permit are built in, plus driving licence and learner’s licence (LLR) expiry for each customer. You can also add your own renewal types, such as road tax, with their own validity period.</p></div>
+  </details>
+  <details>
+    <summary>Can my staff have their own logins?</summary>
+    <div class="answer"><p>Yes, on the Business plan. Invite staff by email; they sign in with their own Google account and work in your branch with owner-controlled roles.</p></div>
+  </details>
+  <details>
+    <summary>Is my data safe?</summary>
+    <div class="answer"><p>Your data lives on your phone, and on paid plans it is also backed up to the cloud with each account kept separate. You can export everything to CSV at any time, so there is no lock-in.</p></div>
+  </details>
+  <details>
+    <summary>How do I cancel?</summary>
+    <div class="answer"><p>Anytime, in two taps, from your Google Play subscriptions page. Your data stays on your phone on the Free plan; nothing is deleted.</p></div>
+  </details>
+  <details>
+    <summary>What are WhatsApp renewal reminders?</summary>
+    <div class="answer"><p>An add-on for Pro and Business plans (₹150/month or ₹1,500/year) that automatically sends WhatsApp messages to customers 7 days and 1 day before a renewal expires. Several renewals for the same customer are grouped into one message. Fair use is 500 messages per branch per month, India only.</p></div>
+  </details>
+  <details>
+    <summary>Can I use it on a computer?</summary>
+    <div class="answer"><p>Not yet. A web app for your office computer, with the dashboard, renewals, customers, vehicles, leads, payments and reports, is coming soon as the Web Access add-on. Its price will be announced when it launches. <a href="/web-app/">See how it looks</a>.</p></div>
+  </details>
+</div>
+  </div>
+</section>
+
+<section class="band band--wash band--tight" aria-labelledby="final-h">
+  <div class="wrap final">
+    <h2 id="final-h">Run your driving school from your pocket</h2>
+    <p class="lede">Free on Google Play. Need a hand getting started? Message us and we will set it up with you.</p>
+    <div class="cta-row">
+      <a class="play-badge js-play" data-cta="final" href="https://play.google.com/store/apps/details?id=com.driveoffice.app" rel="noopener"><img src="/assets/google-play-badge.png" alt="Get it on Google Play" width="646" height="250" loading="lazy" decoding="async"></a>
+      <a class="btn btn--wa js-demo" data-cta="footer-cta" href="https://wa.me/918300930050?text=Hi%2C%20I%20run%20a%20driving%20school.%20I'd%20like%20a%20free%20demo%20of%20DrivingSchoolCRM." rel="noopener" target="_blank"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.5L3 21l2-5.5A8.4 8.4 0 1 1 21 11.5z"/></svg>Talk to us on WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="/"><img src="/assets/icon-192.png" alt="" width="34" height="34" loading="lazy" decoding="async"><span>DrivingSchoolCRM</span></a>
+        <p>Offline-first app for driving schools and RTO service agents in India: customers, vehicles, renewals, licences, leads and payments.</p>
+      </div>
+      <nav aria-labelledby="f-product">
+        <h2 id="f-product">Product</h2>
+        <ul>
+          <li><a href="/#features">Features</a></li>
+          <li><a href="/#simulator">Reminder preview</a></li>
+          <li><a href="/#pricing">Pricing</a></li>
+          <li><a href="/#faq">FAQ</a></li>
+          <li><a class="js-play" data-cta="footer" href="https://play.google.com/store/apps/details?id=com.driveoffice.app" rel="noopener">Get it on Google Play</a></li>
+        </ul>
+      </nav>
+      <nav aria-labelledby="f-guides">
+        <h2 id="f-guides">Guides</h2>
+        <ul>
+          <li><a href="/driving-school-software/">Driving school software</a></li>
+          <li><a href="/rto-agent-software/">RTO agent software</a></li>
+          <li><a href="/vehicle-renewal-reminders/">Vehicle renewal reminders</a></li>
+          <li><a href="/licence-llr-expiry-tracker/">Licence & LLR expiry tracker</a></li>
+          <li><a href="/web-app/">Web app (coming soon)</a></li>
+        </ul>
+      </nav>
+      <nav aria-labelledby="f-legal">
+        <h2 id="f-legal">Legal &amp; support</h2>
         <ul>
           <li><a href="/privacy-policy.html">Privacy Policy</a></li>
           <li><a href="/terms.html">Terms &amp; Conditions</a></li>
           <li><a href="/delete-account.html">Delete Account</a></li>
           <li><a href="mailto:axebelk.apps@gmail.com">Contact Support</a></li>
         </ul>
-      </div>
+      </nav>
     </div>
-    <div class="footer-bottom">
-      <span>© <span id="year"></span> Vijay Kumar. All rights reserved.</span>
+    <div class="foot-bottom">
+      <span>© <span id="year">2026</span> Vijay Kumar. All rights reserved.</span>
       <span>Made for driving schools across India</span>
     </div>
   </div>
 </footer>
-
-<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
-<script src="/js/main.js"></script>
-<script>
-  // Conversion tracking for ads: each demo/WhatsApp/Play click fires a GA4 event
-  // (mark "generate_lead" as a key event in GA4, then import it into Google Ads).
-  document.querySelectorAll('.js-demo').forEach(function (el) {
-    el.addEventListener('click', function () {
-      if (window.gtag) gtag('event', 'generate_lead', { cta: el.getAttribute('data-cta') || 'unknown' });
-    });
-  });
-  document.querySelectorAll('a[href*="play.google.com/store/apps/details"]').forEach(function (el) {
-    el.addEventListener('click', function () {
-      if (window.gtag) gtag('event', 'play_store_click');
-    });
-  });
-</script>
-  <!--Start of Tawk.to Script 
-<script type="text/javascript">
-var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
-(function(){
-var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
-s1.async=true;
-s1.src='https://embed.tawk.to/6a54fff557a47a1d4610b402/1jte0fm5l';
-s1.charset='UTF-8';
-s1.setAttribute('crossorigin','*');
-s0.parentNode.insertBefore(s1,s0);
-})();
-</script>
-<!--End of Tawk.to Script-->
+<a class="wa-float js-demo" data-cta="float" href="https://wa.me/918300930050?text=Hi%2C%20I'd%20like%20the%20free%20setup%20for%20my%20driving%20school." rel="noopener" target="_blank"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.5L3 21l2-5.5A8.4 8.4 0 1 1 21 11.5z"/></svg><span>Free setup</span></a>
+<div class="mobile-cta" id="mobile-cta">
+  <a class="btn btn--go js-play" data-cta="sticky" href="https://play.google.com/store/apps/details?id=com.driveoffice.app" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 3.5v17l14-8.5z"/></svg>Get it on Google Play</a>
+  <a class="btn btn--wa js-demo" data-cta="sticky-wa" href="https://wa.me/918300930050?text=Hi%2C%20I'd%20like%20the%20free%20setup%20for%20my%20driving%20school." rel="noopener" target="_blank" aria-label="Free setup on WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.5L3 21l2-5.5A8.4 8.4 0 1 1 21 11.5z"/></svg></a>
+</div>
 </body>
 </html>
