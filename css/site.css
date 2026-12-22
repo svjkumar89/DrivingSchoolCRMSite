@@ -520,3 +520,7 @@ html:not(.has-js) .js-only { display: none; }
 .nav .btn--login:focus-visible { outline: 3px solid var(--go-bright); outline-offset: 3px; border-radius: 10px; }
 .hero-note { margin: var(--s4) 0 0; font-size: .9375rem; color: var(--ink-2); }
 @media (max-width: 860px) { .nav .btn--login { margin-top: var(--s3); } .nav .btn--login + .btn { margin-top: var(--s2); } }
+
+/* billing period toggle */
+.billing-toggle { display: flex; align-items: center; gap: var(--s4); flex-wrap: wrap; margin-bottom: var(--s5); }
+.billing-toggle p { margin: 0; }

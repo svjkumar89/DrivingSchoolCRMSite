@@ -10,7 +10,7 @@
 <meta name="theme-color" content="#0F172A">
 <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/poppins-700-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/css/site.css?v=20261221b">
+<link rel="stylesheet" href="/css/site.css?v=20261222a">
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <link rel="manifest" href="/manifest.webmanifest">
@@ -249,7 +249,7 @@
 }
 </script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-6E0V2QKHQQ"></script>
-<script defer src="/js/main.js?v=20261221c"></script>
+<script defer src="/js/main.js?v=20261222a"></script>
 <script defer src="/js/interactive.js?v=20261221c"></script>
 </head>
 <body>
@@ -519,6 +519,7 @@
       <fieldset class="field"><legend>More than one phone?</legend><div class="seg"><label><input type="radio" name="pk-multi" value="no" checked><span>No</span></label><label><input type="radio" name="pk-multi" value="yes"><span>Yes</span></label></div></fieldset>
       <p class="picker-out" id="picker-out" aria-live="polite"></p>
     </form>
+    <div class="billing-toggle js-only"><div class="seg" role="radiogroup" aria-label="Billing period"><label><input type="radio" name="billing" value="m" checked><span>Monthly</span></label><label><input type="radio" name="billing" value="y"><span>Yearly (2 months free)</span></label></div><p class="small muted">Prices below follow your choice, including the add-ons.</p></div>
     <div class="plans">
       <div class="plan" data-plan="free">
         <span class="fit">Fits your answers</span>
@@ -538,8 +539,8 @@
       <div class="plan" data-plan="pro">
         <span class="fit">Fits your answers</span>
         <h3>Pro</h3>
-        <p class="price">₹499 <small>/ month</small></p>
-        <p class="alt">or ₹4,999/year (save 2 months)</p>
+        <p class="price" data-m="₹499 <small>/ month</small>" data-y="₹4,999 <small>/ year</small>">₹499 <small>/ month</small></p>
+        <p class="alt" data-m="or ₹4,999/year (save 2 months)" data-y="About ₹417 a month: 2 months free">or ₹4,999/year (save 2 months)</p>
         <ul>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span>500 customers &amp; 2,000 vehicles</span></li>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span>Up to 5 branches</span></li>
@@ -553,8 +554,8 @@
       <div class="plan" data-plan="business">
         <span class="fit">Fits your answers</span>
         <h3>Business</h3>
-        <p class="price">₹699 <small>/ month</small></p>
-        <p class="alt">or ₹6,999/year (save 2 months)</p>
+        <p class="price" data-m="₹699 <small>/ month</small>" data-y="₹6,999 <small>/ year</small>">₹699 <small>/ month</small></p>
+        <p class="alt" data-m="or ₹6,999/year (save 2 months)" data-y="About ₹583 a month: 2 months free">or ₹6,999/year (save 2 months)</p>
         <ul>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span>Everything in Pro</span></li>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span>Unlimited customers &amp; vehicles</span></li>
@@ -579,7 +580,7 @@
     <div class="addons">
       <div class="addon">
         <h3>WhatsApp renewal reminders</h3>
-        <p class="price">₹150 <small>/ month, or ₹1,500/year (save 2 months)</small></p>
+        <p class="price" data-m="₹150 <small>/ month, or ₹1,500/year (save 2 months)</small>" data-y="₹1,500 <small>/ year (2 months free)</small>">₹150 <small>/ month, or ₹1,500/year (save 2 months)</small></p>
         <p>Automatically send WhatsApp renewal reminders to your customers, one grouped message per customer so they get everything in a single notification.</p>
         <ul>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span>Automatic reminders 7 days &amp; 1 day before expiry</span></li>
@@ -593,7 +594,7 @@
       </div>
       <div class="addon">
         <h3>Web Access</h3>
-        <p class="price">₹1,999 <small>/ year</small></p>
+        <p class="price" data-m="₹180 <small>/ month, or ₹1,999/year</small>" data-y="₹1,999 <small>/ year</small>">₹1,999 <small>/ year</small></p>
         <p>Use DrivingSchoolCRM on your office computer at app.drivingschoolcrm.site: a bigger screen for the dashboard, renewals, customers, vehicles, leads, payments and reports, with the same records as your phone.</p>
         <ul>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span>Full-width renewals table with search and filters</span></li>

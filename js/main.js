@@ -171,4 +171,16 @@
       if (paused) stop(); else schedule(STEP);
     });
   }
+
+  /* Pricing: Monthly / Yearly toggle (plans and add-ons carry data-m / data-y markup). */
+  ready(function () {
+    var radios = doc.querySelectorAll('input[name="billing"]');
+    if (!radios.length) return;
+    function apply(mode) {
+      doc.querySelectorAll('[data-m][data-y]').forEach(function (el) { el.innerHTML = el.getAttribute('data-' + mode); });
+    }
+    radios.forEach(function (r) {
+      r.addEventListener('change', function () { if (r.checked) { apply(r.value); track('billing_toggle', { period: r.value }); } });
+    });
+  });
 })();
