@@ -112,21 +112,38 @@
    "publisher": {
     "@id": "https://drivingschoolcrm.site/#org"
    },
-   "offers": {
-    "@type": "Offer",
-    "name": "Web Access add-on (yearly)",
-    "price": "1999",
-    "priceCurrency": "INR",
-    "priceSpecification": {
-     "@type": "UnitPriceSpecification",
+   "offers": [
+    {
+     "@type": "Offer",
+     "name": "Web Access add-on (monthly)",
+     "price": "180",
+     "priceCurrency": "INR",
+     "priceSpecification": {
+      "@type": "UnitPriceSpecification",
+      "price": "180",
+      "priceCurrency": "INR",
+      "billingDuration": "P1M",
+      "unitText": "MONTH"
+     },
+     "url": "https://drivingschoolcrm.site/web-app/",
+     "availability": "https://schema.org/InStock"
+    },
+    {
+     "@type": "Offer",
+     "name": "Web Access add-on (yearly)",
      "price": "1999",
      "priceCurrency": "INR",
-     "billingDuration": "P1Y",
-     "unitText": "YEAR"
-    },
-    "url": "https://drivingschoolcrm.site/web-app/",
-    "availability": "https://schema.org/InStock"
-   }
+     "priceSpecification": {
+      "@type": "UnitPriceSpecification",
+      "price": "1999",
+      "priceCurrency": "INR",
+      "billingDuration": "P1Y",
+      "unitText": "YEAR"
+     },
+     "url": "https://drivingschoolcrm.site/web-app/",
+     "availability": "https://schema.org/InStock"
+    }
+   ]
   },
   {
    "@type": "WebPage",
