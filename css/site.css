@@ -524,3 +524,8 @@ html:not(.has-js) .js-only { display: none; }
 /* billing period toggle */
 .billing-toggle { display: flex; align-items: center; gap: var(--s4); flex-wrap: wrap; margin-bottom: var(--s5); }
 .billing-toggle p { margin: 0; }
+
+/* language switch */
+.nav a.lang-switch { border: 1px solid var(--line); border-radius: 999px; padding: var(--s1) var(--s3); font-size: .875rem; line-height: 1.6; }
+.nav a.lang-switch:hover { border-color: var(--ink-2); }
+@media (max-width: 860px) { .nav a.lang-switch { align-self: flex-start; padding: var(--s2) var(--s4); } }
